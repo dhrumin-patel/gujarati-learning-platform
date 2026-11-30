@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    background-color: #f7f0e7;
+    color: #242424;
+    font-family: "Noto Sans Gujarati", "Shruti", "Nirmala UI", sans-serif;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+}
+
+a:focus-visible {
+    outline: 3px solid #EA580C;
+    outline-offset: 3px;
+}
+
+.skip-link {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 20;
+    padding: 0.75rem 1rem;
+    transform: translateY(-150%);
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+    color: #242424;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+.head {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 4.5rem;
+    padding: 0 clamp(1rem, 5vw, 3rem);
+    box-sizing: border-box;
+    background-color: #38365E;
+}
+
+.name {
+    margin: 0;
+    padding: 0;
+    color: white;
+    font-size: clamp(1.25rem, 2.5vw, 1.75rem);
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.section1 {
+    width: min(90%, 1200px);
+    margin: clamp(1rem, 4vw, 3rem) auto;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.title {
+    width: min(90%, 1200px);
+    margin: 0 auto 1rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.product {
+    box-sizing: border-box;
+    width: min(90%, 1200px);
+    margin: 0 auto 3rem;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 20px;
+    background-color: #38365E;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: clamp(1rem, 3vw, 2rem);
+}
+
+.poster {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: white;
+}
+
+.poster-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.poster-info {
+    display: grid;
+    gap: 0.75rem;
+    padding: 1rem;
+}
+
+.price {
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    background-color: #f7f0e7;
+}
+
+.section2 .price {
+    box-sizing: border-box;
+    border: 2px solid #e8dccb;
+    background-color: #fffaf3;
+    font-weight: 600;
+}
+
+.button {
+    display: inline-block;
+    justify-self: start;
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    background-color: #38365E;
+    color: white;
+    text-decoration: none;
+}
+
+.section2 .button {
+    background-color: #EA580C;
+    color: #000000;
+}
+
+.button:hover,
+.button:focus-visible {
+    background-color: #292744;
+}
+
+.section2 .button:hover,
+.section2 .button:focus-visible {
+    background-color: #C2410C;
+    color: #ffffff;
+}
+
+.detail-page {
+    box-sizing: border-box;
+    width: min(90%, 1000px);
+    margin: clamp(1.5rem, 5vw, 3rem) auto;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-radius: 20px;
+    background-color: #38365E;
+    color: white;
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: clamp(1rem, 3vw, 2rem);
+    margin-top: 1rem;
+}
+
+.detail-image {
+    display: block;
+    width: 100%;
+    max-height: 600px;
+    aspect-ratio: 3 / 4;
+    border-radius: 16px;
+    object-fit: cover;
+}
+
+.detail-info {
+    display: grid;
+    align-content: start;
+    gap: 1rem;
+}
+
+.detail-info .price {
+    color: #242424;
+}
+
+.assessment-detail {
+    font-family: "Noto Sans Gujarati", "Shruti", "Nirmala UI", sans-serif;
+}
+
+.assessment-detail .detail-info {
+    gap: 1.25rem;
+}
+
+.assessment-detail .detail-info h1 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.5;
+}
+
+.assessment-detail .detail-info h2 {
+    font-size: clamp(1.125rem, 2.2vw, 1.375rem);
+    line-height: 1.5;
+}
+
+.assessment-intro,
+.assessment-audience p {
+    color: #f7f0e7;
+    font-size: clamp(1rem, 2vw, 1.125rem);
+    line-height: 1.8;
+}
+
+.assessment-features ul {
+    display: grid;
+    gap: 0.5rem;
+    margin: 0.5rem 0 0;
+    padding-inline-start: 1.5rem;
+    line-height: 1.8;
+}
+
+.assessment-detail .detail-info .assessment-cta {
+    justify-self: start;
+    background-color: #DC2626;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.assessment-detail .detail-info .assessment-cta:hover,
+.assessment-detail .detail-info .assessment-cta:focus-visible {
+    background-color: #B91C1C;
+}
+
+.section3 {
+    box-sizing: border-box;
+    width: min(90%, 1000px);
+    margin: clamp(2rem, 5vw, 4rem) auto;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border: 1px solid #e4d8c8;
+    border-radius: 16px;
+    background-color: #38365E;
+    color: #ffffff;
+    display: grid;
+    gap: 0.75rem;
+    font-family: "Noto Sans Gujarati", "Shruti", "Nirmala UI", sans-serif;
+}
+
+.section3 h2 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.section3 p,
+.section3 address {
+    line-height: 1.6;
+}
+
+.section3 p {
+    color: #f7f0e7;
+    font-size: clamp(1rem, 2.2vw, 1.125rem);
+    font-weight: 500;
+}
+
+.section3 address {
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+.section3 a {
+    color: inherit;
+    text-underline-offset: 0.2em;
+}
+
+.section3 a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.end {
+    box-sizing: border-box;
+    width: 100%;
+    padding: clamp(1.5rem, 4vw, 2.5rem) 1rem;
+    background-color: #C77B42;
+    color: #242424;
+    display: grid;
+    justify-items: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+.end nav {
+    width: 100%;
+}
+
+.end ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.end a {
+    color: inherit;
+    text-underline-offset: 0.2em;
+}
+
+.end a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+.end p {
+    margin: 0;
+}
+
+.policy-page main {
+    box-sizing: border-box;
+    width: min(90%, 900px);
+    margin: clamp(1.5rem, 5vw, 3rem) auto;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border: 1px solid #e4d8c8;
+    border-radius: 16px;
+    background-color: #ffffff;
+}
+
+.policy-page > header {
+    width: min(90%, 900px);
+    margin: clamp(1.5rem, 5vw, 3rem) auto 0;
+    padding: 0 clamp(1.25rem, 4vw, 2.5rem);
+}
+
+.policy-page h1,
+.policy-page h2 {
+    line-height: 1.4;
+}
+
+.policy-page h1 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+.policy-page main > p,
+.policy-page section {
+    margin-top: 1.25rem;
+}
+
+.policy-page main {
+    margin-top: 0;
+}
+
+.policy-page section h2 {
+    margin-bottom: 0.5rem;
+    font-size: clamp(1.25rem, 3vw, 1.5rem);
+}
+
+.policy-page p,
+.policy-page li {
+    line-height: 1.7;
+}
+
+.policy-page ul {
+    display: grid;
+    gap: 0.4rem;
+    margin: 0.5rem 0 0;
+    padding-inline-start: 1.5rem;
+}
+
+.policy-page a {
+    color: #38365E;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 700px) {
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-image {
+        max-height: 480px;
+    }
+}

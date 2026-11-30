@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1067">
+  <rect width="800" height="1067" fill="#38365e"/>
+  <rect x="34" y="34" width="732" height="999" rx="28" fill="#fffaf3"/>
+  <path d="M34 62a28 28 0 0 1 28-28h676a28 28 0 0 1 28 28v22H34z" fill="#ea580c"/>
+  <circle cx="400" cy="270" r="118" fill="#f7f0e7"/>
+  <path d="M344 226h112a18 18 0 0 1 18 18v144H326V244a18 18 0 0 1 18-18z" fill="#fff" stroke="#38365e" stroke-width="12"/>
+  <path d="M354 272h92M354 308h92M354 344h68" stroke="#c77b42" stroke-linecap="round" stroke-width="12"/>
+  <text x="400" y="508" fill="#38365e" font-family="Noto Sans Gujarati, Shruti, sans-serif" font-size="80" font-weight="700" text-anchor="middle">NMMS પરીક્ષા</text>
+  <text x="400" y="614" fill="#38365e" font-family="Noto Sans Gujarati, Shruti, sans-serif" font-size="66" font-weight="600" text-anchor="middle">નમૂના પ્રશ્નપત્રો</text>
+  <path d="M250 682h300" stroke="#ea580c" stroke-linecap="round" stroke-width="10"/>
+  <text x="400" y="766" fill="#57536f" font-family="Noto Sans Gujarati, Shruti, sans-serif" font-size="38" text-anchor="middle">પ્રેક્ટિસ માટેનું મોડેલ પેપર</text>
+</svg>
